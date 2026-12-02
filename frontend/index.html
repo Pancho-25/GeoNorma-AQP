@@ -1,0 +1,695 @@
+
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GeoNorma AQP | Zonificación de Arequipa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body class="bg-gray-50 text-gray-800 font-sans antialiased min-h-screen flex flex-col">
+
+  <!-- ENCABEZADO -->
+  <header class="fixed top-0 left-0 w-full bg-white/95 backdrop-blur-md border-b border-gray-200 z-50">
+
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+
+      <a href="#inicio" class="flex items-center gap-3">
+        <div class="bg-emerald-600 p-2.5 rounded-xl text-xl font-bold flex items-center justify-center">
+          <img
+            src="fotos/favicons/mapa.png"
+            alt="Zonificación Icono"
+            class="w-7 h-7 object-contain invert brightness-0"
+          >
+        </div>
+
+        <div class="flex flex-col leading-none">
+          <span class="text-xl font-extrabold tracking-tight text-emerald-800">GeoNorma</span>
+          <span class="text-sm font-bold text-emerald-600 tracking-widest">AQP</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-base font-semibold text-gray-700">
+        <a href="#inicio" class="nav-link border-b-2 border-emerald-600 text-emerald-700 pb-1 transition-all">Inicio</a>
+        <a href="#mapa" class="nav-link border-b-2 border-transparent pb-1 transition-all hover:text-emerald-600">Mapa</a>
+        <a href="#normativa" class="nav-link border-b-2 border-transparent pb-1 transition-all hover:text-emerald-600">Normativa</a>
+        <a href="#informacion" class="nav-link border-b-2 border-transparent pb-1 transition-all hover:text-emerald-600">Información</a>
+      </nav>
+
+      <button
+        id="menu-btn"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+        class="md:hidden p-2 text-gray-600 hover:text-emerald-600 focus:outline-none"
+      >
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-200 px-6 pt-3 pb-6 space-y-3 text-sm font-medium shadow-lg">
+      <a href="#inicio" class="mobile-link block px-3 py-2 rounded-lg bg-emerald-50 text-emerald-700 font-bold">Inicio</a>
+      <a href="#mapa" class="mobile-link block px-3 py-2 rounded-lg transition-colors hover:bg-gray-100">Mapa</a>
+      <a href="#normativa" class="mobile-link block px-3 py-2 rounded-lg transition-colors hover:bg-gray-100">Normativa</a>
+      <a href="#informacion" class="mobile-link block px-3 py-2 rounded-lg transition-colors hover:bg-gray-100">Información</a>
+    </div>
+
+  </header>
+
+  <main class="flex-1 mt-20">
+
+    <!-- INICIO -->
+    <section id="inicio" class="relative min-h-[520px] flex items-center border-b border-gray-200 overflow-hidden">
+
+      <div id="carousel-slides" class="absolute inset-0 w-full h-full">
+        <div class="carousel-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-100" style="background-image: url('fotos/arequipa.jpg');"></div>
+        <div class="carousel-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('fotos/obras.png');"></div>
+        <div class="carousel-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('fotos/obras2.jpg');"></div>
+        <div class="carousel-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 opacity-0" style="background-image: url('fotos/arequipa2.jpg');"></div>
+      </div>
+
+      <div class="absolute inset-0 bg-gradient-to-r from-white via-white/90 via-50% to-transparent z-10"></div>
+
+      <div class="relative max-w-7xl mx-auto px-6 py-16 w-full z-20">
+
+        <div class="max-w-2xl space-y-8">
+
+          <div class="space-y-4">
+
+            <h1 class="text-4xl sm:text-5xl font-black text-gray-900 leading-tight">
+              Zonificación <br>
+              de <span class="text-emerald-600">Arequipa</span>
+            </h1>
+
+            <p class="text-gray-700 text-sm sm:text-base leading-relaxed font-medium">
+              Plataforma de consulta de la zonificación y normativa urbana de referencia para cualquier punto de la ciudad de Arequipa.
+            </p>
+
+          </div>
+
+          <!-- TARJETAS DE INICIO CON CONTRASTE MEJORADO -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 lg:gap-5 pt-4">
+
+            <!-- ZONIFICACIÓN -->
+<div class="flex flex-col lg:flex-row items-start gap-3 bg-white/90 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none p-3 lg:p-0 rounded-xl lg:rounded-none shadow-md lg:shadow-none border border-white/80 lg:border-transparent">
+              <div class="p-3 bg-emerald-100 rounded-xl shrink-0 flex items-center justify-center">
+                <img src="fotos/faviconsinicio/mapainicio.png" alt="Zonificación" class="w-7 h-7 object-contain">
+              </div>
+
+              <div class="min-w-0">
+                <h3 class="font-extrabold text-gray-950 text-sm sm:text-base leading-snug">
+                  Zonificación
+                </h3>
+
+                <p class="text-[13px] sm:text-sm text-gray-900 font-semibold leading-snug mt-1">
+                  Visualiza las zonas y usos de suelo vigentes.
+                </p>
+              </div>
+
+            </div>
+
+            <!-- BÚSQUEDA -->
+     <div class="flex flex-col lg:flex-row items-start gap-3 bg-white/90 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none p-3 lg:p-0 rounded-xl lg:rounded-none shadow-md lg:shadow-none border border-white/80 lg:border-transparent">
+
+              <div class="p-3 bg-emerald-100 rounded-xl shrink-0 flex items-center justify-center">
+                <img src="fotos/faviconsinicio/buscarinicio.png" alt="Búsqueda" class="w-7 h-7 object-contain">
+              </div>
+
+              <div class="min-w-0">
+                <h3 class="font-extrabold text-gray-950 text-sm sm:text-base leading-snug">
+                  Búsqueda
+                </h3>
+
+                <p class="text-[13px] sm:text-sm text-gray-900 font-semibold leading-snug mt-1">
+                  Busca por dirección, código de zona o referencia.
+                </p>
+              </div>
+
+            </div>
+
+            <!-- NORMATIVA -->
+     <div class="flex flex-col lg:flex-row items-start gap-3 bg-white/90 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none p-3 lg:p-0 rounded-xl lg:rounded-none shadow-md lg:shadow-none border border-white/80 lg:border-transparent">
+
+              <div class="p-3 bg-emerald-100 rounded-xl shrink-0 flex items-center justify-center">
+                <img src="fotos/faviconsinicio/normativainicio.png" alt="Normativa" class="w-7 h-7 object-contain">
+              </div>
+
+              <div class="min-w-0">
+                <h3 class="font-extrabold text-gray-950 text-sm sm:text-base leading-snug">
+                  Normativa
+                </h3>
+
+                <p class="text-[13px] sm:text-sm text-gray-900 font-semibold leading-snug mt-1">
+                  Accede a la normativa urbana y documentos oficiales.
+                </p>
+              </div>
+
+            </div>
+
+            <!-- INFORMACIÓN -->
+   <div class="flex flex-col lg:flex-row items-start gap-3 bg-white/90 lg:bg-transparent backdrop-blur-sm lg:backdrop-blur-none p-3 lg:p-0 rounded-xl lg:rounded-none shadow-md lg:shadow-none border border-white/80 lg:border-transparent">
+
+              <div class="p-3 bg-emerald-100 rounded-xl shrink-0 flex items-center justify-center">
+                <img src="fotos/faviconsinicio/informacioninicio.png" alt="Información" class="w-7 h-7 object-contain">
+              </div>
+
+              <div class="min-w-0">
+                <h3 class="font-extrabold text-gray-950 text-sm sm:text-base leading-snug">
+                  Información
+                </h3>
+
+                <p class="text-[13px] sm:text-sm text-gray-900 font-semibold leading-snug mt-1">
+                  Conoce más sobre el proyecto y la fuente de los datos.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <!-- INDICADORES DEL CARRUSEL -->
+          <div class="flex items-center gap-2 pt-2" id="carousel-indicators">
+            <button aria-label="Slide 1" class="w-2.5 h-2.5 rounded-full bg-emerald-600 transition-all"></button>
+            <button aria-label="Slide 2" class="w-2.5 h-2.5 rounded-full bg-gray-300 transition-all"></button>
+            <button aria-label="Slide 3" class="w-2.5 h-2.5 rounded-full bg-gray-300 transition-all"></button>
+            <button aria-label="Slide 4" class="w-2.5 h-2.5 rounded-full bg-gray-300 transition-all"></button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- MAPA DE ZONIFICACIÓN -->
+    <section id="mapa" class="py-12 px-6 max-w-7xl mx-auto space-y-6">
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+
+        <div class="flex items-center gap-4">
+
+          <div class="p-3.5 bg-emerald-100/90 rounded-2xl shrink-0 flex items-center justify-center">
+            <img src="fotos/favicons/mapa.png" alt="Mapa Icono" class="w-8 h-8 object-contain">
+          </div>
+
+          <div>
+            <h2 class="text-2xl font-black text-gray-900 tracking-tight uppercase">
+              MAPA DE ZONIFICACIÓN
+            </h2>
+            <p class="text-xs text-gray-500 mt-0.5">
+              Explora la zonificación de Arequipa de manera interactiva. Datos de referencia: PDM 2016–2025; vigencia normativa pendiente de verificación.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+
+        <!-- VISOR CARTOGRÁFICO -->
+        <div class="lg:col-span-2 relative bg-white border border-gray-200 rounded-2xl shadow-sm overflow-hidden h-[580px]">
+
+          <iframe
+            id="mapa-frame"
+            src="mapa.html"
+            title="Visor de Zonificación Arequipa"
+            class="w-full h-full border-0"
+            loading="lazy">
+          </iframe>
+
+          <a
+            href="mapa.html"
+            target="_blank"
+            class="absolute bottom-4 left-4 bg-white/95 hover:bg-emerald-600 text-gray-800 hover:text-white backdrop-blur-sm px-4 py-2.5 rounded-xl border border-gray-200 shadow-md font-bold text-xs flex items-center gap-2 transition-all group z-10">
+            <span>Visualizar mapa completo</span>
+            <span class="group-hover:translate-x-0.5 transition-transform">↗</span>
+          </a>
+
+        </div>
+
+        <!-- FICHA NORMATIVA LATERAL -->
+        <div id="card-zonificacion" aria-live="polite" class="bg-white border border-gray-200 rounded-2xl p-6 shadow-sm space-y-5 transition-all">
+
+          <div class="flex items-center justify-between border-b pb-3">
+            <span id="zone-code" class="bg-purple-600 text-white font-extrabold text-xs px-3 py-1 rounded-md">—</span>
+          </div>
+
+          <div>
+            <h3 id="zone-title" class="font-extrabold text-gray-900 text-sm">
+              Selecciona una zona en el mapa
+            </h3>
+          </div>
+
+          <div class="space-y-1">
+            <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">
+              USO PRINCIPAL
+            </span>
+            <p id="zone-use" class="text-xs font-semibold text-gray-800">
+              Haz clic en un polígono para consultar sus datos.
+            </p>
+          </div>
+
+          <div class="space-y-2 pt-2 border-t border-gray-100">
+
+            <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">
+              PARÁMETROS URBANÍSTICOS
+            </span>
+
+            <div class="space-y-1.5 text-xs">
+
+              <div class="flex justify-between py-1 border-b border-gray-50">
+                <span class="text-gray-500">Densidad neta</span>
+                <span id="param-densidad" class="font-bold text-gray-800">—</span>
+              </div>
+
+              <div class="flex justify-between gap-3 py-1 border-b border-gray-50">
+                <span class="text-gray-500 shrink-0">Altura según alternativa</span>
+                <span id="param-altura" class="font-bold text-gray-800 text-right">—</span>
+              </div>
+
+              <div class="flex justify-between py-1 border-b border-gray-50">
+                <span class="text-gray-500">Área libre mínima</span>
+                <span id="param-area-libre" class="font-bold text-gray-800">—</span>
+              </div>
+
+              <div class="flex justify-between py-1 border-b border-gray-50">
+                <span class="text-gray-500">Lote mínimo</span>
+                <span id="param-lote" class="font-bold text-gray-800">—</span>
+              </div>
+
+              <div class="flex justify-between py-1 border-b border-gray-50">
+                <span class="text-gray-500">Frente mínimo</span>
+                <span id="param-frente" class="font-bold text-gray-800">—</span>
+              </div>
+
+              <div class="flex justify-between py-1 border-b border-gray-50">
+                <span class="text-gray-500">Estacionamientos</span>
+                <span id="param-estacionamiento" class="font-bold text-gray-800">—</span>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="space-y-1 pt-2 border-t border-gray-100 text-xs">
+            <span class="text-[10px] font-bold text-gray-400 uppercase tracking-wider block">
+              NORMA QUE LA REGULA
+            </span>
+            <p id="zone-source" class="text-gray-700 font-medium text-[11px]">—</p>
+          </div>
+
+          <div class="pt-2">
+            <button class="w-full bg-emerald-50 hover:bg-emerald-100 text-emerald-800 font-bold py-2.5 px-4 rounded-xl text-xs transition-colors flex items-center justify-center gap-2">
+              <span>↗ Ver ficha completa</span>
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NORMATIVA -->
+    <section id="normativa" class="py-12 px-6 max-w-7xl mx-auto space-y-6">
+
+      <div class="flex items-center gap-4">
+
+        <div class="p-3.5 bg-purple-100/90 rounded-2xl shrink-0 flex items-center justify-center">
+          <img src="fotos/favicons/normativa.png" alt="Normativa Icono" class="w-10 h-10 object-contain">
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-black text-gray-900 tracking-tight uppercase">
+            NORMATIVA
+          </h2>
+          <p class="text-sm text-gray-500 mt-0.5">
+            Consulta la normativa urbana de referencia y documentos oficiales relacionados.
+          </p>
+        </div>
+
+      </div>
+
+      <div id="documentos-normativa" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <!-- DOCUMENTO 1 -->
+        <article class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Zonificación PDM Arequipa 2016–2025 · OM 975
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 16.9 MB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/zonificacion-pdm-2016-2025-om975.pdf" download aria-label="Descargar Zonificación PDM Arequipa 2016–2025 · OM 975" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+        <!-- DOCUMENTO 2 -->
+        <article class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Zonificación y compatibilidades
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 640 KB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/zonificacion-y-compatibilidades.pdf" download aria-label="Descargar Zonificación y compatibilidades" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+        <!-- DOCUMENTO 3 -->
+        <article class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Cuadro de compatibilidades
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 126 KB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/cuadro-de-compatibilidades.pdf" download aria-label="Descargar Cuadro de compatibilidades" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+        <!-- DOCUMENTO 4 -->
+        <article class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Zonas de reglamentación especial
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 466 KB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/zonas-de-reglamentacion-especial.pdf" download aria-label="Descargar Zonas de reglamentación especial" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+        <!-- DOCUMENTO EXTRA 1 -->
+        <article hidden data-documento-extra class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Habilitaciones urbanas
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 467 KB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/habilitaciones-urbanas.pdf" download aria-label="Descargar Habilitaciones urbanas" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+        <!-- DOCUMENTO EXTRA 2 -->
+        <article hidden data-documento-extra class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Disposiciones complementarias finales
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 432 KB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/disposiciones-complementarias-finales.pdf" download aria-label="Descargar Disposiciones complementarias finales" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+        <!-- DOCUMENTO EXTRA 3 -->
+        <article hidden data-documento-extra class="bg-white p-6 rounded-2xl border border-gray-200/80 shadow-sm flex items-start justify-between gap-3 hover:shadow-md transition-shadow">
+
+          <div class="flex items-start gap-4 min-w-0">
+            <div class="w-12 h-12 bg-purple-50 rounded-2xl flex items-center justify-center shrink-0">
+              <img src="fotos/favicons/normativa.png" alt="" class="w-8 h-8 object-contain">
+            </div>
+            <div class="min-w-0">
+              <h4 class="font-extrabold text-gray-900 text-base leading-snug break-words">
+                Reglamento · PUD-CC
+              </h4>
+              <p class="text-xs text-gray-500 mt-2 font-medium">PDF · 8.4 MB</p>
+            </div>
+          </div>
+
+          <a href="documentos/normativa/002-pud-cc-reglamento.pdf" download aria-label="Descargar Reglamento · PUD-CC" class="text-gray-500 hover:text-emerald-600 p-1.5 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/>
+            </svg>
+          </a>
+
+        </article>
+
+      </div>
+
+      <div class="flex justify-center pt-2">
+
+        <button
+          id="toggle-documentos"
+          type="button"
+          aria-expanded="false"
+          aria-controls="documentos-normativa"
+          class="inline-flex items-center gap-2 border border-purple-200 text-purple-700 hover:bg-purple-50 font-bold px-7 py-3 rounded-xl text-sm transition-colors shadow-sm"
+        >
+          <span>📁 Ver más documentos (3)</span>
+        </button>
+
+      </div>
+
+    </section>
+
+    <!-- INFORMACIÓN -->
+    <section id="informacion" class="py-12 px-6 max-w-7xl mx-auto space-y-6">
+
+      <div class="flex items-center gap-4">
+
+        <div class="p-3.5 bg-blue-100/90 rounded-2xl shrink-0 flex items-center justify-center">
+          <img src="fotos/favicons/informacion.png" alt="Información Icono" class="w-10 h-10 object-contain">
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-black text-gray-900 tracking-tight uppercase">
+            INFORMACIÓN
+          </h2>
+          <p class="text-sm text-gray-500 mt-0.5">
+            Conoce más sobre el proyecto, el equipo de trabajo y la fuente de los datos.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <div class="bg-white p-7 rounded-2xl border border-gray-200/80 shadow-sm space-y-4 hover:shadow-md transition-shadow">
+
+          <div class="w-20 h-20 rounded-2xl bg-blue-50 flex items-center justify-center shrink-0">
+            <img src="fotos/faviconsinformacion/proyecto.png" alt="Proyecto" class="w-12 h-12 object-contain">
+          </div>
+
+          <h3 class="font-extrabold text-gray-900 text-lg">
+            Sobre el proyecto
+          </h3>
+
+          <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+            Plataforma académica desarrollada para facilitar la consulta de la zonificación y normativa urbana de Arequipa.
+          </p>
+
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl border border-gray-200/80 shadow-sm space-y-4 hover:shadow-md transition-shadow">
+
+          <div class="w-20 h-20 rounded-2xl bg-blue-50 flex items-center justify-center shrink-0">
+            <img src="fotos/faviconsinformacion/datos.png" alt="Fuente de datos" class="w-12 h-12 object-contain">
+          </div>
+
+          <h3 class="font-extrabold text-gray-900 text-lg">
+            Fuente de datos
+          </h3>
+
+          <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+            Información geoespacial y normativa obtenida del PDM Arequipa 2016-2025 y Ordenanza N° 975-MPA.
+          </p>
+
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl border border-gray-200/80 shadow-sm space-y-4 hover:shadow-md transition-shadow">
+
+          <div class="w-20 h-20 rounded-2xl bg-blue-50 flex items-center justify-center shrink-0">
+            <img src="fotos/faviconsinformacion/trabajo.png" alt="Equipo de trabajo" class="w-12 h-12 object-contain">
+          </div>
+
+          <h3 class="font-extrabold text-gray-900 text-lg">
+            Equipo de trabajo
+          </h3>
+
+          <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+            Proyecto académico desarrollado por estudiantes de Ingeniería en Informática.
+          </p>
+
+        </div>
+
+        <div class="bg-white p-7 rounded-2xl border border-gray-200/80 shadow-sm space-y-4 hover:shadow-md transition-shadow">
+
+          <div class="w-20 h-20 rounded-2xl bg-blue-50 flex items-center justify-center shrink-0">
+            <img src="fotos/faviconsinformacion/aviso.png" alt="Aviso" class="w-12 h-12 object-contain">
+          </div>
+
+          <h3 class="font-extrabold text-gray-900 text-lg">
+            Aviso
+          </h3>
+
+          <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+            La información es referencial e informativa. No reemplaza los documentos oficiales ni autorizaciones municipales.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="bg-slate-950 text-slate-300 py-12 border-t border-slate-800 text-xs">
+
+    <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+
+      <div class="space-y-3">
+
+        <div class="flex items-center gap-3">
+          <div class="bg-emerald-600 p-2 rounded-lg flex items-center justify-center">
+            <img src="fotos/favicons/mapa.png" alt="Zonificación Logo" class="w-5 h-5 object-contain invert brightness-0">
+          </div>
+          <div class="flex flex-col leading-none">
+            <span class="text-base font-extrabold text-white">GeoNorma</span>
+            <span class="text-xs font-bold text-emerald-400">AQP</span>
+          </div>
+        </div>
+
+        <p class="text-slate-400 text-[11px] leading-relaxed">
+          Plataforma de consulta de la zonificación y normativa urbana de Arequipa.
+        </p>
+
+      </div>
+
+      <div class="space-y-2">
+
+        <h4 class="font-bold text-white text-xs uppercase tracking-wider">
+          Navegación
+        </h4>
+
+        <ul class="space-y-1.5 text-slate-400 text-[11px]">
+          <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+          <li><a href="#mapa" class="hover:text-white transition-colors">Mapa</a></li>
+          <li><a href="#normativa" class="hover:text-white transition-colors">Normativa</a></li>
+          <li><a href="#informacion" class="hover:text-white transition-colors">Información</a></li>
+        </ul>
+
+      </div>
+
+      <div class="space-y-2">
+
+        <h4 class="font-bold text-white text-xs uppercase tracking-wider">
+          Enlaces
+        </h4>
+
+        <ul class="space-y-1.5 text-slate-400 text-[11px]">
+          <li><a href="#" class="hover:text-white transition-colors">PDM Arequipa 2016-2025</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Ordenanza N° 975-MPA</a></li>
+          <li><a href="#" class="hover:text-white transition-colors">Municipalidad Provincial de Arequipa</a></li>
+        </ul>
+
+      </div>
+
+      <div class="space-y-2">
+
+        <h4 class="font-bold text-white text-xs uppercase tracking-wider">
+          Contacto
+        </h4>
+
+        <ul class="space-y-1.5 text-slate-400 text-[11px]">
+          <li class="flex items-center gap-2">✉️ contacto@zonificacionarequipa.gob.pe</li>
+          <li class="flex items-center gap-2">📍 Arequipa, Perú</li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <div class="max-w-7xl mx-auto px-6 mt-10 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-[11px] text-slate-500 gap-4">
+
+      <p>© 2025 Zonificación Arequipa. Todos los derechos reservados.</p>
+
+      <a href="#inicio" aria-label="Volver arriba" class="p-2 bg-slate-900 rounded-lg hover:bg-slate-800 text-slate-300 transition-colors">
+        ▲
+      </a>
+
+    </div>
+
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="js/index.js"></script>
+  <script src="js/normativa.js"></script>
+
+</body>
+</html>
