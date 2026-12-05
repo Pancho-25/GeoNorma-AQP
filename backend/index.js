@@ -6,6 +6,7 @@ const cors = require('cors');
 const helmet = require('helmet');
 const rateLimit = require('express-rate-limit');
 const pool = require('./database');
+const postgis = pool.postgisSchema;
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -121,7 +122,7 @@ app.get('/api/poligonos', async (req, res) => {
             SELECT
                 fid,
                 codigo_zona,
-                ST_AsGeoJSON(ST_Transform(geom, 4326)) AS geometria
+                ${postgis}.ST_AsGeoJSON(${postgis}.ST_Transform(geom, 4326)) AS geometria
             FROM public.poligonos_zonificacion
             ORDER BY fid;
         `);
@@ -189,10 +190,10 @@ app.get('/api/consultaZona', async (req, res) => {
             FROM public.poligonos_zonificacion p
             JOIN public.zonificacion_normativa z
                 ON z.codigo_zona = p.codigo_zona
-            WHERE ST_Intersects(
+            WHERE ${postgis}.ST_Intersects(
                 p.geom,
-                ST_Transform(
-                    ST_SetSRID(ST_MakePoint($1, $2), 4326),
+                ${postgis}.ST_Transform(
+                    ${postgis}.ST_SetSRID(${postgis}.ST_MakePoint($1, $2), 4326),
                     32719
                 )
             )
@@ -228,3 +229,4 @@ app.get('/api/consultaZona', async (req, res) => {
 app.listen(PORT, () => {
     console.log(`GeoNorma AQP ejecutándose en http://localhost:${PORT}`);
 });
+
