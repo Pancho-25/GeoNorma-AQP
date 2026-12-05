@@ -11,7 +11,9 @@
   2. Mapa completo: muestra su propia ficha normativa.
 */
 
-const API = 'http://localhost:3000';
+const API = ['localhost', '127.0.0.1'].includes(location.hostname)
+    ? 'http://localhost:3000'
+    : 'https://geonorma-aqp-api.vercel.app';
 
 const mapaIndependiente = window.parent === window;
 
